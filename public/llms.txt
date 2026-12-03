@@ -1,0 +1,9 @@
+# Chrono
+
+Chrono is a watch store featuring timeless designs and modern watches.
+
+## Main page
+- URL: https://Chrono.com/
+- Description: Discover carefully selected watches that combine timeless design, quality craftsmanship, and modern style.
+
+The site currently includes featured watch collections, brand highlights, product details, and a newsletter subscription section.
