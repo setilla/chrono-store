@@ -1,0 +1,325 @@
+{
+    "products":  [
+                     {
+                         "id":  "watch-01",
+                         "name":  "Heritage Automatic",
+                         "brand":  "Rolex",
+                         "description":  "Rolex Heritage Automatic, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/496c6fe7a3264dc5b1d90c01a7df1598.jpg",
+                         "price":  168,
+                         "compareAtPrice":  185,
+                         "currency":  "USD",
+                         "featured":  true
+                     },
+                     {
+                         "id":  "watch-02",
+                         "name":  "Classic Chronograph",
+                         "brand":  "Omega",
+                         "description":  "Omega Classic Chronograph, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/f195bd4431514e6488c46f83ade01336.jpg",
+                         "price":  185,
+                         "compareAtPrice":  204,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-03",
+                         "name":  "Ocean Diver",
+                         "brand":  "Cartier",
+                         "description":  "Cartier Ocean Diver, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/320d704d34454f58bd330f68369e26b5.jpg",
+                         "price":  202,
+                         "compareAtPrice":  223,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-04",
+                         "name":  "Midnight Dress",
+                         "brand":  "Tag Heuer",
+                         "description":  "Tag Heuer Midnight Dress, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/a29516d53103483e88399c18152d5125.jpg",
+                         "price":  219,
+                         "compareAtPrice":  242,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-05",
+                         "name":  "Field Explorer",
+                         "brand":  "Longines",
+                         "description":  "Longines Field Explorer, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/0f435c50241e47d59794f6cf17a22926.jpg",
+                         "price":  236,
+                         "compareAtPrice":  261,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-06",
+                         "name":  "Heritage Moonphase",
+                         "brand":  "Tissot",
+                         "description":  "Tissot Heritage Moonphase, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/76f7e967b08f4c50a9ac2e979ca72c59.jpg",
+                         "price":  253,
+                         "compareAtPrice":  280,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-07",
+                         "name":  "Pilot Chronograph",
+                         "brand":  "Seiko",
+                         "description":  "Seiko Pilot Chronograph, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/1322b3b578e049538d4abbe109142d54.jpg",
+                         "price":  270,
+                         "compareAtPrice":  299,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-08",
+                         "name":  "Urban Automatic",
+                         "brand":  "Casio",
+                         "description":  "Casio Urban Automatic, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/4124cf2f711b48e595855bbc01326153.jpg",
+                         "price":  287,
+                         "compareAtPrice":  318,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-09",
+                         "name":  "Sport GMT",
+                         "brand":  "Citizen",
+                         "description":  "Citizen Sport GMT, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/496c6fe7a3264dc5b1d90c01a7df1598.jpg",
+                         "price":  304,
+                         "compareAtPrice":  337,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-10",
+                         "name":  "Minimalist Steel",
+                         "brand":  "Fossil",
+                         "description":  "Fossil Minimalist Steel, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/f195bd4431514e6488c46f83ade01336.jpg",
+                         "price":  321,
+                         "compareAtPrice":  356,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-11",
+                         "name":  "Grand Complication",
+                         "brand":  "Rolex",
+                         "description":  "Rolex Grand Complication, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/320d704d34454f58bd330f68369e26b5.jpg",
+                         "price":  338,
+                         "compareAtPrice":  375,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-12",
+                         "name":  "Racing Chronograph",
+                         "brand":  "Omega",
+                         "description":  "Omega Racing Chronograph, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/a29516d53103483e88399c18152d5125.jpg",
+                         "price":  355,
+                         "compareAtPrice":  394,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-13",
+                         "name":  "Coastal Diver",
+                         "brand":  "Cartier",
+                         "description":  "Cartier Coastal Diver, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/0f435c50241e47d59794f6cf17a22926.jpg",
+                         "price":  372,
+                         "compareAtPrice":  413,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-14",
+                         "name":  "Royal Calendar",
+                         "brand":  "Tag Heuer",
+                         "description":  "Tag Heuer Royal Calendar, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/76f7e967b08f4c50a9ac2e979ca72c59.jpg",
+                         "price":  389,
+                         "compareAtPrice":  432,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-15",
+                         "name":  "Aviation GMT",
+                         "brand":  "Longines",
+                         "description":  "Longines Aviation GMT, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/1322b3b578e049538d4abbe109142d54.jpg",
+                         "price":  406,
+                         "compareAtPrice":  451,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-16",
+                         "name":  "Heritage Tank",
+                         "brand":  "Tissot",
+                         "description":  "Tissot Heritage Tank, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/4124cf2f711b48e595855bbc01326153.jpg",
+                         "price":  423,
+                         "compareAtPrice":  470,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-17",
+                         "name":  "Precision Quartz",
+                         "brand":  "Seiko",
+                         "description":  "Seiko Precision Quartz, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/496c6fe7a3264dc5b1d90c01a7df1598.jpg",
+                         "price":  440,
+                         "compareAtPrice":  489,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-18",
+                         "name":  "Open Heart Automatic",
+                         "brand":  "Casio",
+                         "description":  "Casio Open Heart Automatic, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/f195bd4431514e6488c46f83ade01336.jpg",
+                         "price":  457,
+                         "compareAtPrice":  508,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-19",
+                         "name":  "Classic Moonwatch",
+                         "brand":  "Citizen",
+                         "description":  "Citizen Classic Moonwatch, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/320d704d34454f58bd330f68369e26b5.jpg",
+                         "price":  474,
+                         "compareAtPrice":  527,
+                         "currency":  "USD",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "watch-20",
+                         "name":  "Executive Day-Date",
+                         "brand":  "Fossil",
+                         "description":  "Fossil Executive Day-Date, crafted for enduring style and precise timekeeping.",
+                         "image":  "https://www.irantimer.com/Images/Products/Middle/a29516d53103483e88399c18152d5125.jpg",
+                         "price":  491,
+                         "compareAtPrice":  546,
+                         "currency":  "USD",
+                         "featured":  false
+                     }
+                 ],
+    "home":  {
+                 "hero":  {
+                              "title":  [
+                                            "Crafting Time,",
+                                            "Defining Moments"
+                                        ],
+                              "quote":  "I couldn\u0027t be happier with my new watch. The craftsmanship is impeccable, and every detail reflects quality.",
+                              "featuredEyebrow":  "Men\u0027s Watches",
+                              "featuredTitle":  [
+                                                    "Trending Watch",
+                                                    "Collection"
+                                                ],
+                              "cta":  "Shop Now"
+                          },
+                 "latest":  {
+                                "title":  [
+                                              "Introducing Our",
+                                              "Latest Addition"
+                                          ],
+                                "cta":  "View All Product"
+                            },
+                 "story":  {
+                               "title":  [
+                                             "Define Time",
+                                             "with Moments"
+                                         ],
+                               "eyebrow":  "Explore what\u0027s in store for you this week!",
+                               "description":  "Explore a curated selection of timeless designs crafted with precision and elegance.",
+                               "cta":  "Discover Product"
+                           },
+                 "brands":  {
+                                "title":  [
+                                              "Check Out Our",
+                                              "Shop\u0027s Brands"
+                                          ],
+                                "items":  [
+                                              "Rolex",
+                                              "Omega Sense",
+                                              "Strata Pro",
+                                              "Lumina Core"
+                                          ]
+                            },
+                 "detail":  {
+                                "title":  [
+                                              "Here is our Single",
+                                              "Product Details"
+                                          ],
+                                "brand":  "Omega Sense",
+                                "rating":  "Total Ratings (5.00)",
+                                "price":  "$189.00",
+                                "oldPrice":  "$183.00",
+                                "description":  "Dive into a world where cutting-edge technology fuses with classic design. Our smart and traditional watches are designed to keep you on time and in style."
+                            },
+                 "newsletter":  {
+                                    "title":  [
+                                                  "Subscribe to",
+                                                  "our newsletter"
+                                              ],
+                                    "description":  "Dive into a world where cutting-edge technology fuses with classic design. Our smart and traditional watches are designed to keep you on time and in style.",
+                                    "placeholder":  "Enter your e-mail",
+                                    "cta":  "Subscribe Now"
+                                },
+                 "footerColumns":  [
+                                       {
+                                           "title":  "Shop",
+                                           "links":  [
+                                                         "Watch",
+                                                         "Purchase"
+                                                     ]
+                                       },
+                                       {
+                                           "title":  "Customer Services",
+                                           "links":  [
+                                                         "About Us",
+                                                         "Contact Us",
+                                                         "FAQs",
+                                                         "User Account",
+                                                         "Privacy Policy"
+                                                     ]
+                                       },
+                                       {
+                                           "title":  "Style Tips",
+                                           "links":  [
+                                                         "Articles",
+                                                         "Style Guides",
+                                                         "Inspiration"
+                                                     ]
+                                       },
+                                       {
+                                           "title":  "Links",
+                                           "links":  [
+                                                         "Contact Us",
+                                                         "Payment Options",
+                                                         "Shopping Services"
+                                                     ]
+                                       }
+                                   ]
+             },
+    "subscribers":  [
+
+                    ]
+}

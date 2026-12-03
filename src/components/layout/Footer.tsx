@@ -1,29 +1,36 @@
-﻿import { homeContent } from '@/constants/home';
-import { DotIcon } from '@/components/icons/DotIcon';
-import { FacebookIcon } from '@/components/icons/FacebookIcon';
+﻿import { FacebookIcon } from '@/components/icons/FacebookIcon';
 import { InstagramIcon } from '@/components/icons/InstagramIcon';
 import { XIcon } from '@/components/icons/XIcon';
+import Link from 'next/link';
 
-export function Footer() {
+export function Footer({ columns }: { columns: readonly { title: string; links: readonly string[] }[] }) {
    const socialLinks = [
-      { name: 'Community', Icon: DotIcon },
-      { name: 'Facebook', Icon: FacebookIcon },
-      { name: 'X', Icon: XIcon },
-      { name: 'Instagram', Icon: InstagramIcon },
+      { name: 'Facebook', Icon: FacebookIcon, href: 'https://www.facebook.com/chrono' },
+      { name: 'X', Icon: XIcon, href: 'https://x.com/chrono' },
+      { name: 'Instagram', Icon: InstagramIcon, href: 'https://www.instagram.com/chrono' },
    ];
    return (
-      <footer id='footer' className='pt-12 text-[10px]'>
+      <footer id='footer' className='pt-12 text-xs'>
          <div className='flex flex-wrap justify-between gap-8'>
             <div className='flex flex-wrap gap-10'>
-               {homeContent.footerColumns.map((column) => (
+               {columns.map((column) => (
                   <div key={column.title}>
                      <p className='mb-3 font-serif text-sm'>{column.title}</p>
                      <ul className='space-y-2.5'>
                         {column.links.map((link) => (
                            <li key={link}>
-                              <a href='#' className='cursor-pointer'>
+                              <Link
+                                 href={
+                                    link === 'Watch' || link === 'Purchase'
+                                       ? '/products'
+                                       : link === 'About Us'
+                                         ? '/#story-title'
+                                         : '/#footer'
+                                 }
+                                 className='cursor-pointer transition-colors hover:text-amber-600 dark:hover:text-amber-300'
+                              >
                                  {link}
-                              </a>
+                              </Link>
                            </li>
                         ))}
                      </ul>
@@ -31,14 +38,16 @@ export function Footer() {
                ))}
             </div>
             <div className='flex gap-1'>
-               {socialLinks.map(({ name, Icon }) => (
+               {socialLinks.map(({ name, Icon, href }) => (
                   <a
                      key={name}
-                     href='#'
+                     href={href}
+                     target='_blank'
+                     rel='noreferrer'
                      aria-label={name}
-                     className='grid h-5 w-5 cursor-pointer place-items-center rounded-full border border-black/40 dark:border-white/40'
+                     className='grid h-8 w-8 cursor-pointer place-items-center rounded-full border border-black/40 transition-colors hover:border-black hover:bg-black hover:text-white dark:border-white/40 dark:hover:border-white dark:hover:bg-white dark:hover:text-black'
                   >
-                     <Icon size={9} />
+                     <Icon size={16} />
                   </a>
                ))}
             </div>

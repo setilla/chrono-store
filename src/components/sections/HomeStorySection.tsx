@@ -1,29 +1,33 @@
-﻿import { homeContent } from '@/constants/home';
-import { ActionPill } from '@/components/ui/ActionPill';
+﻿import { ActionPill } from '@/components/ui/ActionPill';
 import { ProductImage } from '@/components/ui/ProductImage';
+import { watchImages } from '@/constants/watch-images';
 
-export function HomeStorySection() {
+export function HomeStorySection({
+   content,
+}: {
+   content: { title: readonly string[]; eyebrow: string; description: string; cta: string };
+}) {
    return (
-      <section className='border-t border-black/10 py-14'>
+      <section aria-labelledby='story-title' className='border-t border-black/10 py-14'>
          <div className='grid gap-8 md:grid-cols-[1fr_280px]'>
             <div>
-               <h2 className='text-5xl font-medium leading-[1.05] md:text-7xl'>
-                  {homeContent.story.title[0]}
+               <h2 id='story-title' className='text-5xl font-medium leading-[1.05] md:text-7xl'>
+                  {content.title[0]}
                   <br />
-                  {homeContent.story.title[1]}
+                  {content.title[1]}
                </h2>
-               <div className='mt-8 grid gap-6 md:grid-cols-2'>
-                  <ProductImage src='/images/1.jpg' alt='Watch detail from the Chrono collection' className='h-60' />
+               <div className='mt-8 grid gap-6 text-xs leading-relaxed md:grid-cols-2'>
+                  <ProductImage src={watchImages[2]} alt='Watch detail from the Chrono collection' className='h-60' />
                   <div className='flex flex-col justify-center gap-4 text-[10px]'>
-                     <p className='text-xs'>{homeContent.story.eyebrow}</p>
-                     <p>{homeContent.story.description}</p>
+                     <p className='text-xs'>{content.eyebrow}</p>
+                     <p>{content.description}</p>
                      <div>
-                        <ActionPill>{homeContent.story.cta}</ActionPill>
+                        <ActionPill>{content.cta}</ActionPill>
                      </div>
                   </div>
                </div>
             </div>
-            <ProductImage src='/images/4.jpg' alt='Featured watch from the side' className='h-96 md:mt-0' />
+            <ProductImage src={watchImages[3]} alt='Featured watch from the side' className='h-96 md:mt-0' />
          </div>
       </section>
    );
