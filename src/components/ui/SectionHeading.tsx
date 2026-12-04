@@ -2,7 +2,7 @@
 
 type SectionHeadingProps = { children: ReactNode; light?: boolean };
 
-export function SectionHeading({ children, light = false }: SectionHeadingProps) {
+const SectionHeading = ({ children, light = false }: SectionHeadingProps) => {
    return (
       <h2
          className={`text-center text-5xl font-medium leading-[1.05] md:text-7xl ${light ? 'text-white' : 'text-black'}`}
@@ -10,4 +10,6 @@ export function SectionHeading({ children, light = false }: SectionHeadingProps)
          {children}
       </h2>
    );
-}
+};
+
+export { SectionHeading };

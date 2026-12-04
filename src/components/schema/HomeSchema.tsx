@@ -1,9 +1,14 @@
 import { siteConfig } from '@/config/site';
 import { createHomeSchema } from '@/lib/schema/home';
 import { JsonLD } from '@/components/schema/JsonLD';
-import type { Product } from '@/lib/data/store';
+import type { Product } from '@/types/product';
 
-export function HomeSchema({ products, description }: { products: Product[]; description: string }) {
+interface Props {
+   products: Product[];
+   description: string;
+}
+
+const HomeSchema = ({ products, description }: Props) => {
    const schema = createHomeSchema({
       siteUrl: siteConfig.url,
       siteName: siteConfig.name,
@@ -18,4 +23,6 @@ export function HomeSchema({ products, description }: { products: Product[]; des
       })),
    });
    return <JsonLD data={schema} />;
-}
+};
+
+export { HomeSchema };

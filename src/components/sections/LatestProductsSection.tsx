@@ -1,17 +1,16 @@
 import Link from 'next/link';
+import { AddToCartButton } from '@/components/pages/cart/AddToCartButton';
 import { ActionPill } from '@/components/ui/ActionPill';
 import { ProductImage } from '@/components/ui/ProductImage';
 import { SectionHeading } from '@/components/ui/SectionHeading';
-import { AddToCartButton } from '@/components/cart/AddToCartButton';
-import type { Product } from '@/lib/data/store';
+import type { Product } from '@/types/product';
 
-export function LatestProductsSection({
-   products,
-   content,
-}: {
+interface Props {
    products: Product[];
    content: { title: readonly string[]; cta: string };
-}) {
+}
+
+const LatestProductsSection = ({ products, content }: Props) => {
    return (
       <section id='products' aria-labelledby='latest-heading' className='py-16'>
          <SectionHeading>
@@ -52,4 +51,6 @@ export function LatestProductsSection({
          </div>
       </section>
    );
-}
+};
+
+export { LatestProductsSection };

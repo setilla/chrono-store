@@ -1,7 +1,7 @@
 import type { SVGProps } from 'react';
 import { SvgIcon } from '@/components/ui/SvgIcon';
 type IconProps = SVGProps<SVGSVGElement> & { size?: number; fill?: string; sw?: number };
-export function InstagramIcon(props: IconProps) {
+const InstagramIcon = (props: IconProps) => {
    return (
       <SvgIcon {...props}>
          <rect width='20' height='20' x='2' y='2' rx='5' ry='5' />
@@ -9,4 +9,6 @@ export function InstagramIcon(props: IconProps) {
          <line x1='17.5' x2='17.51' y1='6.5' y2='6.5' />
       </SvgIcon>
    );
-}
+};
+
+export { InstagramIcon };

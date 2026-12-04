@@ -1,11 +1,9 @@
-﻿import { ActionPill } from '@/components/ui/ActionPill';
-import { ProductImage } from '@/components/ui/ProductImage';
 import { Stars } from '@/components/icons/Stars';
+import { ActionPill } from '@/components/ui/ActionPill';
+import { ProductImage } from '@/components/ui/ProductImage';
 import { watchImages } from '@/constants/watch-images';
 
-export function HomeHero({
-   content,
-}: {
+interface Props {
    content: {
       title: readonly string[];
       quote: string;
@@ -13,7 +11,9 @@ export function HomeHero({
       featuredTitle: readonly string[];
       cta: string;
    };
-}) {
+}
+
+const HomeHero = ({ content }: Props) => {
    return (
       <>
          <section aria-labelledby='home-title' className='py-10 text-center'>
@@ -28,7 +28,7 @@ export function HomeHero({
                <div className='mb-2'>
                   <Stars />
                </div>
-               “{content.quote}”
+               �{content.quote}�
                <p className='mt-20 text-xs'>
                   {content.featuredEyebrow}
                   <br />
@@ -52,4 +52,6 @@ export function HomeHero({
          </section>
       </>
    );
-}
+};
+
+export { HomeHero };

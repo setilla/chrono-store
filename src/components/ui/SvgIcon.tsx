@@ -3,7 +3,7 @@
 type IconProps = SVGProps<SVGSVGElement> & { size?: number; fill?: string; sw?: number };
 type SvgIconProps = IconProps & { children?: ReactNode };
 
-export function SvgIcon({ children, size = 12, fill = 'none', sw = 1.5, className = '', ...props }: SvgIconProps) {
+const SvgIcon = ({ children, size = 12, fill = 'none', sw = 1.5, className = '', ...props }: SvgIconProps) => {
    return (
       <svg
          width={size}
@@ -21,4 +21,6 @@ export function SvgIcon({ children, size = 12, fill = 'none', sw = 1.5, classNam
          {children}
       </svg>
    );
-}
+};
+
+export { SvgIcon };

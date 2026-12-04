@@ -1,5 +1,9 @@
 import { SvgIcon } from '@/components/ui/SvgIcon';
-export function Stars({ size = 14 }: { size?: number }) {
+interface Props {
+   size?: number;
+}
+
+const Stars = ({ size = 14 }: Props) => {
    return (
       <span className='inline-flex gap-0.5 text-yellow-400' role='img' aria-label='5 out of 5 stars'>
          {Array.from({ length: 5 }, (_, i) => (
@@ -9,4 +13,6 @@ export function Stars({ size = 14 }: { size?: number }) {
          ))}
       </span>
    );
-}
+};
+
+export { Stars };

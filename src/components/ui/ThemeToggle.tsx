@@ -5,7 +5,7 @@ import { useTheme } from 'next-themes';
 import { MoonIcon } from '@/components/icons/MoonIcon';
 import { SunIcon } from '@/components/icons/SunIcon';
 
-export function ThemeToggle() {
+const ThemeToggle = () => {
    const { resolvedTheme, setTheme } = useTheme();
    const [mounted, setMounted] = useState(false);
    useEffect(() => setMounted(true), []);
@@ -21,4 +21,6 @@ export function ThemeToggle() {
          {isDark ? <SunIcon size={16} /> : <MoonIcon size={16} />}
       </button>
    );
-}
+};
+
+export { ThemeToggle };

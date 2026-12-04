@@ -1,18 +1,19 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
-import { ProductImage } from '@/components/ui/ProductImage';
-import { ChevronDownIcon } from '@/components/icons/ChevronDownIcon';
-import type { Product } from '@/lib/data/store';
 
-export function BrandsSection({
-   content,
-   products,
-}: {
+import { useState } from 'react';
+import type { Product } from '@/types/product';
+
+import { ChevronDownIcon } from '@/components/icons/ChevronDownIcon';
+import { ProductImage } from '@/components/ui/ProductImage';
+
+interface Props {
    content: { title: readonly string[]; items: readonly string[] };
    products: Product[];
-}) {
+}
+
+const BrandsSection = ({ content, products }: Props) => {
    const [active, setActive] = useState(content.items[0] ?? '');
    const selectedProduct =
       products.find((product) => product.brand.toLowerCase().includes(active.toLowerCase())) ?? products[0];
@@ -69,4 +70,6 @@ export function BrandsSection({
          </div>
       </section>
    );
-}
+};
+
+export { BrandsSection };

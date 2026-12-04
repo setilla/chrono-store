@@ -1,12 +1,12 @@
-﻿import { ActionPill } from '@/components/ui/ActionPill';
+import { ActionPill } from '@/components/ui/ActionPill';
 import { ProductImage } from '@/components/ui/ProductImage';
 import { watchImages } from '@/constants/watch-images';
 
-export function HomeStorySection({
-   content,
-}: {
+interface Props {
    content: { title: readonly string[]; eyebrow: string; description: string; cta: string };
-}) {
+}
+
+const HomeStorySection = ({ content }: Props) => {
    return (
       <section aria-labelledby='story-title' className='border-t border-black/10 py-14'>
          <div className='grid gap-8 md:grid-cols-[1fr_280px]'>
@@ -31,4 +31,6 @@ export function HomeStorySection({
          </div>
       </section>
    );
-}
+};
+
+export { HomeStorySection };

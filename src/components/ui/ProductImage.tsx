@@ -9,14 +9,14 @@ export type ProductImageProps = {
    objectFit?: 'cover' | 'contain';
 };
 
-export function ProductImage({
+const ProductImage = ({
    src,
    alt,
    className = '',
    imageClassName = '',
    priority = false,
    objectFit = 'cover',
-}: ProductImageProps) {
+}: ProductImageProps) => {
    return (
       <div className={`relative overflow-hidden bg-neutral-100 dark:bg-neutral-800 ${className}`}>
          <Image
@@ -30,4 +30,6 @@ export function ProductImage({
          />
       </div>
    );
-}
+};
+
+export { ProductImage };

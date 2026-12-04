@@ -1,11 +1,12 @@
-﻿import { ThemeToggle } from '@/components/ui/ThemeToggle';
+import Link from 'next/link';
+
+import { CartLink } from '@/components/pages/cart/CartLink';
 import { ChevronDownIcon } from '@/components/icons/ChevronDownIcon';
 import { HeartIcon } from '@/components/icons/HeartIcon';
 import { SearchIcon } from '@/components/icons/SearchIcon';
-import { CartLink } from '@/components/cart/CartLink';
-import Link from 'next/link';
+import { ThemeToggle } from '@/components/ui/ThemeToggle';
 
-export function Header() {
+const Header = () => {
    return (
       <header className='flex items-center justify-between border-b border-black/10 py-5 text-xs dark:border-white/15'>
          <nav aria-label='Main navigation' className='hidden gap-6 md:flex'>
@@ -63,4 +64,6 @@ export function Header() {
          </div>
       </header>
    );
-}
+};
+
+export { Header };

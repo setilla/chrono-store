@@ -1,15 +1,19 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+
 import { ChevronRightIcon } from '@/components/icons/ChevronRightIcon';
 import { ProductImage } from '@/components/ui/ProductImage';
+
+import { newsletterService } from '@/services/newsletterService';
+
 import { watchImages } from '@/constants/watch-images';
 
-export function NewsletterSection({
-   content,
-}: {
+interface Props {
    content: { title: readonly string[]; description: string; placeholder: string; cta: string };
-}) {
+}
+
+const NewsletterSection = ({ content }: Props) => {
    const [status, setStatus] = useState('');
    const [pending, setPending] = useState(false);
    async function subscribe(event: FormEvent<HTMLFormElement>) {
@@ -18,13 +22,8 @@ export function NewsletterSection({
       setStatus('');
       const form = new FormData(event.currentTarget);
       try {
-         const response = await fetch('/api/subscribe', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ email: form.get('email') }),
-         });
-         const result = await response.json();
-         setStatus(result.message ?? result.error);
+         const { response, result } = await newsletterService.subscribe(form.get('email'));
+         setStatus(result.message ?? result.error ?? 'Subscription completed.');
          if (response.ok) event.currentTarget.reset();
       } catch {
          setStatus('Subscription could not be completed. Please try again.');
@@ -69,4 +68,6 @@ export function NewsletterSection({
          </div>
       </section>
    );
-}
+};
+
+export { NewsletterSection };

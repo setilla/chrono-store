@@ -3,7 +3,7 @@ import { ChevronRightIcon } from '@/components/icons/ChevronRightIcon';
 
 type ActionPillProps = { children: ReactNode; dark?: boolean; type?: 'button' | 'submit'; onClick?: () => void };
 
-export function ActionPill({ children, dark = false, type = 'button', onClick }: ActionPillProps) {
+const ActionPill = ({ children, dark = false, type = 'button', onClick }: ActionPillProps) => {
    return (
       <button
          type={type}
@@ -14,4 +14,6 @@ export function ActionPill({ children, dark = false, type = 'button', onClick }:
          <ChevronRightIcon className='ml-3 inline' size={16} />
       </button>
    );
-}
+};
+
+export { ActionPill };

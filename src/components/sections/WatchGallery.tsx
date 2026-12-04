@@ -8,7 +8,12 @@ import { ArrowLeftIcon } from '@/components/icons/ArrowLeftIcon';
 import { ArrowRightIcon } from '@/components/icons/ArrowRightIcon';
 import { ProductImage } from '@/components/ui/ProductImage';
 
-export default function WatchGallery({ images, alt }: { images: string[]; alt: string }) {
+interface Props {
+   images: string[];
+   alt: string;
+}
+
+const WatchGallery = ({ images, alt }: Props) => {
    return (
       <div className='relative'>
          <Swiper
@@ -45,4 +50,6 @@ export default function WatchGallery({ images, alt }: { images: string[]; alt: s
          </button>
       </div>
    );
-}
+};
+
+export { WatchGallery };

@@ -3,9 +3,14 @@
 import { PlusIcon } from '@/components/icons/PlusIcon';
 import { useAppDispatch } from '@/lib/cart/hooks';
 import { addToCart } from '@/lib/cart/cartSlice';
-import type { Product } from '@/lib/data/store';
+import type { Product } from '@/types/product';
 
-export function AddToCartButton({ product, className = '' }: { product: Product; className?: string }) {
+interface Props {
+   product: Product;
+   className?: string;
+}
+
+const AddToCartButton = ({ product, className = '' }: Props) => {
    const dispatch = useAppDispatch();
    return (
       <button
@@ -27,4 +32,6 @@ export function AddToCartButton({ product, className = '' }: { product: Product;
          <PlusIcon size={16} />
       </button>
    );
-}
+};
+
+export { AddToCartButton };

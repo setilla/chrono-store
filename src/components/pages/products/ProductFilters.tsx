@@ -3,7 +3,11 @@
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useEffect, useState, type FormEvent } from 'react';
 
-export function ProductFilters({ brands }: { brands: string[] }) {
+interface Props {
+   brands: string[];
+}
+
+const ProductFilters = ({ brands }: Props) => {
    const router = useRouter();
    const params = useSearchParams();
    const [query, setQuery] = useState(params.get('q') ?? '');
@@ -16,7 +20,7 @@ export function ProductFilters({ brands }: { brands: string[] }) {
       setMinPrice(params.get('minPrice') ?? '');
       setMaxPrice(params.get('maxPrice') ?? '');
    }, [params]);
-   function apply(event: FormEvent) {
+   const apply = (event: FormEvent) => {
       event.preventDefault();
       const next = new URLSearchParams();
       if (query.trim()) next.set('q', query.trim());
@@ -24,14 +28,14 @@ export function ProductFilters({ brands }: { brands: string[] }) {
       if (minPrice) next.set('minPrice', minPrice);
       if (maxPrice) next.set('maxPrice', maxPrice);
       router.push(`/products${next.size ? `?${next.toString()}` : ''}`, { scroll: false });
-   }
-   function clear() {
+   };
+   const clear = () => {
       setQuery('');
       setBrand('');
       setMinPrice('');
       setMaxPrice('');
       router.push('/products', { scroll: false });
-   }
+   };
    return (
       <form
          onSubmit={apply}
@@ -99,4 +103,6 @@ export function ProductFilters({ brands }: { brands: string[] }) {
          </button>
       </form>
    );
-}
+};
+
+export { ProductFilters };

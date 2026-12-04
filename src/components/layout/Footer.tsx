@@ -1,9 +1,14 @@
-﻿import { FacebookIcon } from '@/components/icons/FacebookIcon';
-import { InstagramIcon } from '@/components/icons/InstagramIcon';
-import { XIcon } from '@/components/icons/XIcon';
 import Link from 'next/link';
 
-export function Footer({ columns }: { columns: readonly { title: string; links: readonly string[] }[] }) {
+import { FacebookIcon } from '@/components/icons/FacebookIcon';
+import { InstagramIcon } from '@/components/icons/InstagramIcon';
+import { XIcon } from '@/components/icons/XIcon';
+
+interface Props {
+   columns: readonly { title: string; links: readonly string[] }[];
+}
+
+const Footer = ({ columns }: Props) => {
    const socialLinks = [
       { name: 'Facebook', Icon: FacebookIcon, href: 'https://www.facebook.com/chrono' },
       { name: 'X', Icon: XIcon, href: 'https://x.com/chrono' },
@@ -57,4 +62,6 @@ export function Footer({ columns }: { columns: readonly { title: string; links: 
          </div>
       </footer>
    );
-}
+};
+
+export { Footer };

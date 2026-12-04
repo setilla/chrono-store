@@ -1,24 +1,22 @@
 'use client';
 
-import { useState } from 'react';
 import dynamic from 'next/dynamic';
-import { ProductImage } from '@/components/ui/ProductImage';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import { useState } from 'react';
+
+import { AddToCartButton } from '@/components/pages/cart/AddToCartButton';
 import { MinusIcon } from '@/components/icons/MinusIcon';
 import { PlusIcon } from '@/components/icons/PlusIcon';
 import { Stars } from '@/components/icons/Stars';
-import { AddToCartButton } from '@/components/cart/AddToCartButton';
-import type { Product } from '@/lib/data/store';
+import { ProductImage } from '@/components/ui/ProductImage';
+import { SectionHeading } from '@/components/ui/SectionHeading';
 import { watchImages } from '@/constants/watch-images';
+import type { Product } from '@/types/product';
 
-const WatchGallery = dynamic(() => import('./WatchGallery'), {
+const WatchGallery = dynamic(() => import('./WatchGallery').then((module) => module.WatchGallery), {
    ssr: false,
    loading: () => <div className='h-80 animate-pulse bg-neutral-100 dark:bg-neutral-800' />,
 });
-export function ProductDetailsSection({
-   product,
-   content,
-}: {
+interface Props {
    product?: Product;
    content: {
       title: readonly string[];
@@ -28,7 +26,9 @@ export function ProductDetailsSection({
       oldPrice: string;
       description: string;
    };
-}) {
+}
+
+const ProductDetailsSection = ({ product, content }: Props) => {
    const [quantity, setQuantity] = useState(1);
    return (
       <section className='py-16'>
@@ -110,4 +110,6 @@ export function ProductDetailsSection({
          </div>
       </section>
    );
-}
+};
+
+export { ProductDetailsSection };

@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ShoppingBagIcon } from '@/components/icons/ShoppingBagIcon';
 import { useAppSelector } from '@/lib/cart/hooks';
 
-export function CartLink() {
+const CartLink = () => {
    const count = useAppSelector((state) => state.cart.items.reduce((sum, item) => sum + item.quantity, 0));
    return (
       <Link
@@ -20,4 +20,6 @@ export function CartLink() {
          )}
       </Link>
    );
-}
+};
+
+export { CartLink };

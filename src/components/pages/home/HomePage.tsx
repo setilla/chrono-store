@@ -1,5 +1,5 @@
-import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
+import { Footer } from '@/components/layout/Footer';
 import { BrandsSection } from '@/components/sections/BrandsSection';
 import { HomeHero } from '@/components/sections/HomeHero';
 import { HomeStorySection } from '@/components/sections/HomeStorySection';
@@ -7,9 +7,14 @@ import { LatestProductsSection } from '@/components/sections/LatestProductsSecti
 import { NewsletterSection } from '@/components/sections/NewsletterSection';
 import { ProductDetailsSection } from '@/components/sections/ProductDetailsSection';
 import { HomeSchema } from '@/components/schema/HomeSchema';
-import type { HomeData, Product } from '@/lib/data/store';
+import type { Product } from '@/types/product';
+import type { HomeData } from '@/types/store';
 
-export function HomePage({ data }: { data: HomeData & { products: Product[] } }) {
+interface Props {
+   data: HomeData & { products: Product[] };
+}
+
+const HomePage = ({ data }: Props) => {
    return (
       <main className='mx-auto max-w-[1440px] bg-[#fafafa] text-black transition-colors dark:bg-neutral-900 dark:text-neutral-100'>
          <HomeSchema products={data.products} description={data.detail.description} />
@@ -27,4 +32,6 @@ export function HomePage({ data }: { data: HomeData & { products: Product[] } })
          </div>
       </main>
    );
-}
+};
+
+export { HomePage };

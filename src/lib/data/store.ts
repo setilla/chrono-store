@@ -2,28 +2,10 @@ import 'server-only';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { homeContent } from '@/constants/home';
-
-export type Product = {
-   id: string;
-   name: string;
-   brand: string;
-   description: string;
-   image: string;
-   price: number;
-   compareAtPrice: number;
-   currency: string;
-   featured?: boolean;
-};
-export type HomeData = {
-   hero: typeof homeContent.hero;
-   latest: typeof homeContent.latest;
-   story: typeof homeContent.story;
-   brands: typeof homeContent.brands;
-   detail: typeof homeContent.detail;
-   newsletter: typeof homeContent.newsletter;
-   footerColumns: typeof homeContent.footerColumns;
-};
-export type StoreData = { products: Product[]; home: HomeData; subscribers: string[] };
+import type { Product } from '@/types/product';
+import type { StoreData } from '@/types/store';
+export type { Product } from '@/types/product';
+export type { HomeData, StoreData } from '@/types/store';
 
 import { watchImages } from '@/constants/watch-images';
 export { watchImages } from '@/constants/watch-images';

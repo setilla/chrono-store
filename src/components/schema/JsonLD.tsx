@@ -2,6 +2,8 @@
 
 type JsonLDProps = { data: Record<string, unknown> };
 
-export function JsonLD({ data }: JsonLDProps) {
+const JsonLD = ({ data }: JsonLDProps) => {
    return <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
-}
+};
+
+export { JsonLD };

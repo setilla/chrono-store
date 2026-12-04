@@ -1,13 +1,18 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import type { Product } from '@/lib/data/store';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { AddToCartButton } from '@/components/pages/cart/AddToCartButton';
 import { ProductImage } from '@/components/ui/ProductImage';
-import { AddToCartButton } from '@/components/cart/AddToCartButton';
+import { productService } from '@/services/productService';
+import type { ProductPageResult } from '@/types/product';
 
-type PageResult = { products: Product[]; page: number; limit: number; total: number; hasMore: boolean };
-export function InfiniteProductGrid({ initial, searchParams }: { initial: PageResult; searchParams: string }) {
+interface Props {
+   initial: ProductPageResult;
+   searchParams: string;
+}
+
+const InfiniteProductGrid = ({ initial, searchParams }: Props) => {
    const [items, setItems] = useState(initial.products);
    const [hasMore, setHasMore] = useState(initial.hasMore);
    const [loading, setLoading] = useState(false);
@@ -22,9 +27,7 @@ export function InfiniteProductGrid({ initial, searchParams }: { initial: PageRe
          const query = new URLSearchParams(searchParams);
          query.set('page', String(page.current + 1));
          query.set('limit', String(initial.limit));
-         const response = await fetch(`/api/products?${query.toString()}`);
-         if (!response.ok) throw new Error('Products could not be loaded.');
-         const result = (await response.json()) as PageResult;
+         const result = await productService.getProducts(query);
          setItems((current) => [...current, ...result.products]);
          setHasMore(result.hasMore);
          page.current = result.page;
@@ -96,4 +99,6 @@ export function InfiniteProductGrid({ initial, searchParams }: { initial: PageRe
          {items.length === 0 && <p className='py-16 text-center'>No watches match those filters.</p>}
       </>
    );
-}
+};
+
+export { InfiniteProductGrid };

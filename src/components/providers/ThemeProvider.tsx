@@ -3,11 +3,15 @@
 import { ThemeProvider as NextThemeProvider } from 'next-themes';
 import type { ReactNode } from 'react';
 
-type ThemeProviderProps = { children: ReactNode };
-export function ThemeProvider({ children }: ThemeProviderProps) {
+interface Props {
+   children: ReactNode;
+}
+const ThemeProvider = ({ children }: Props) => {
    return (
       <NextThemeProvider attribute='class' defaultTheme='light'>
          {children}
       </NextThemeProvider>
    );
-}
+};
+
+export { ThemeProvider };

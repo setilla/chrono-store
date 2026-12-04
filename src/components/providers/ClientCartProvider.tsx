@@ -5,7 +5,11 @@ import { Provider } from 'react-redux';
 import { makeStore, type AppStore } from '@/lib/cart/store';
 import { hydrateCart, type CartItem } from '@/lib/cart/cartSlice';
 
-export default function ClientCartProvider({ children }: { children: ReactNode }) {
+interface Props {
+   children: ReactNode;
+}
+
+const ClientCartProvider = ({ children }: Props) => {
    const storeRef = useRef<AppStore | null>(null);
    if (!storeRef.current) storeRef.current = makeStore();
    const store = storeRef.current;
@@ -23,4 +27,6 @@ export default function ClientCartProvider({ children }: { children: ReactNode }
       });
    }, [store]);
    return <Provider store={store}>{children}</Provider>;
-}
+};
+
+export { ClientCartProvider };
