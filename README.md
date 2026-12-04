@@ -35,7 +35,7 @@ A responsive watch e-commerce storefront built with Next.js. Browse a curated wa
 ### Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/chrono-store.git
+git clone https://github.com/setilla/chrono-store.git
 cd chrono-store
 npm install
 npm run dev
