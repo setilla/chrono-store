@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ProductsPage } from '@/components/pages/products/ProductsPage';
+import ProductsPage from '@/components/pages/products/ProductsPage';
 import { readStore } from '@/lib/data/store';
 
 export const metadata: Metadata = { title: 'All Watches' };

@@ -1,9 +1,9 @@
-﻿'use client';
+'use client';
 
 import { useEffect, useState } from 'react';
 import { useTheme } from 'next-themes';
-import { MoonIcon } from '@/components/icons/MoonIcon';
-import { SunIcon } from '@/components/icons/SunIcon';
+import MoonIcon from '@/components/icons/MoonIcon';
+import SunIcon from '@/components/icons/SunIcon';
 
 const ThemeToggle = () => {
    const { resolvedTheme, setTheme } = useTheme();
@@ -23,4 +23,4 @@ const ThemeToggle = () => {
    );
 };
 
-export { ThemeToggle };
+export default ThemeToggle;

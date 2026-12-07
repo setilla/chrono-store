@@ -4,3 +4,4 @@ export async function GET() {
    const store = await readStore();
    return NextResponse.json({ ...store.home, products: store.products.slice(0, 3) });
 }
+

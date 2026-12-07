@@ -4,9 +4,9 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { A11y, Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import { ArrowLeftIcon } from '@/components/icons/ArrowLeftIcon';
-import { ArrowRightIcon } from '@/components/icons/ArrowRightIcon';
-import { ProductImage } from '@/components/ui/ProductImage';
+import ArrowLeftIcon from '@/components/icons/ArrowLeftIcon';
+import ArrowRightIcon from '@/components/icons/ArrowRightIcon';
+import ProductImage from '@/components/ui/ProductImage';
 
 interface Props {
    images: string[];
@@ -52,4 +52,4 @@ const WatchGallery = ({ images, alt }: Props) => {
    );
 };
 
-export { WatchGallery };
+export default WatchGallery;

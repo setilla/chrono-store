@@ -1,7 +1,7 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import { siteConfig } from '@/config/site';
-import { ThemeProvider } from '@/components/providers/ThemeProvider';
-import { CartProvider } from '@/components/providers/CartProvider';
+import ThemeProvider from '@/components/providers/ThemeProvider';
+import CartProvider from '@/components/providers/CartProvider';
 import './globals.css';
 
 const canonicalUrl = siteConfig.url.replace(/\/$/, '');

@@ -16,3 +16,4 @@ export type ProductDetailSchemaInput = {
    brand: string;
    availability?: string;
 };
+

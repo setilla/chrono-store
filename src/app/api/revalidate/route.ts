@@ -5,3 +5,4 @@ export async function POST(request: Request) {
    refreshHome();
    return NextResponse.json({ revalidated: true, tag: 'home' });
 }
+

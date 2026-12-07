@@ -2,10 +2,10 @@
 
 import { useState, type FormEvent } from 'react';
 
-import { ChevronRightIcon } from '@/components/icons/ChevronRightIcon';
-import { ProductImage } from '@/components/ui/ProductImage';
+import ChevronRightIcon from '@/components/icons/ChevronRightIcon';
+import ProductImage from '@/components/ui/ProductImage';
 
-import { newsletterService } from '@/services/newsletterService';
+import { newsletterService } from '@/services/commonService';
 
 import { watchImages } from '@/constants/watch-images';
 
@@ -22,7 +22,7 @@ const NewsletterSection = ({ content }: Props) => {
       setStatus('');
       const form = new FormData(event.currentTarget);
       try {
-         const { response, result } = await newsletterService.subscribe(form.get('email'));
+         const { response, result } = await newsletterService(form.get('email'));
          setStatus(result.message ?? result.error ?? 'Subscription completed.');
          if (response.ok) event.currentTarget.reset();
       } catch {
@@ -70,4 +70,4 @@ const NewsletterSection = ({ content }: Props) => {
    );
 };
 
-export { NewsletterSection };
+export default NewsletterSection;

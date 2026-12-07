@@ -1,4 +1,4 @@
-﻿import Image from 'next/image';
+import Image from 'next/image';
 
 export type ProductImageProps = {
    src: string;
@@ -32,4 +32,4 @@ const ProductImage = ({
    );
 };
 
-export { ProductImage };
+export default ProductImage;

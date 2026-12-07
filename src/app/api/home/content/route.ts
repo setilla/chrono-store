@@ -13,3 +13,4 @@ export async function PUT(request: Request) {
    refreshHome();
    return NextResponse.json(store.home);
 }
+

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { ThemeProvider as NextThemeProvider } from 'next-themes';
 import type { ReactNode } from 'react';
@@ -14,4 +14,4 @@ const ThemeProvider = ({ children }: Props) => {
    );
 };
 
-export { ThemeProvider };
+export default ThemeProvider;

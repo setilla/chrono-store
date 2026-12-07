@@ -33,3 +33,4 @@ const cartSlice = createSlice({
 
 export const { hydrateCart, addToCart, setQuantity, removeFromCart, clearCart } = cartSlice.actions;
 export default cartSlice.reducer;
+

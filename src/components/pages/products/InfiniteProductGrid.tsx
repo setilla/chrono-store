@@ -2,9 +2,12 @@
 
 import Link from 'next/link';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { AddToCartButton } from '@/components/pages/cart/AddToCartButton';
-import { ProductImage } from '@/components/ui/ProductImage';
-import { productService } from '@/services/productService';
+
+import AddToCartButton from '@/components/pages/cart/AddToCartButton';
+import ProductImage from '@/components/ui/ProductImage';
+
+import { getProductsService } from '@/services/productService';
+
 import type { ProductPageResult } from '@/types/product';
 
 interface Props {
@@ -17,8 +20,10 @@ const InfiniteProductGrid = ({ initial, searchParams }: Props) => {
    const [hasMore, setHasMore] = useState(initial.hasMore);
    const [loading, setLoading] = useState(false);
    const [error, setError] = useState('');
+
    const page = useRef(initial.page);
    const sentinel = useRef<HTMLDivElement>(null);
+
    const loadNext = useCallback(async () => {
       if (loading || !hasMore) return;
       setLoading(true);
@@ -27,7 +32,7 @@ const InfiniteProductGrid = ({ initial, searchParams }: Props) => {
          const query = new URLSearchParams(searchParams);
          query.set('page', String(page.current + 1));
          query.set('limit', String(initial.limit));
-         const result = await productService.getProducts(query);
+         const result = await getProductsService(query);
          setItems((current) => [...current, ...result.products]);
          setHasMore(result.hasMore);
          page.current = result.page;
@@ -37,6 +42,7 @@ const InfiniteProductGrid = ({ initial, searchParams }: Props) => {
          setLoading(false);
       }
    }, [hasMore, initial.limit, loading, searchParams]);
+
    useEffect(() => {
       const node = sentinel.current;
       if (!node) return;
@@ -49,6 +55,7 @@ const InfiniteProductGrid = ({ initial, searchParams }: Props) => {
       observer.observe(node);
       return () => observer.disconnect();
    }, [loadNext]);
+
    return (
       <>
          <p className='mb-6 text-sm text-black/60 dark:text-white/60'>
@@ -101,4 +108,4 @@ const InfiniteProductGrid = ({ initial, searchParams }: Props) => {
    );
 };
 
-export { InfiniteProductGrid };
+export default InfiniteProductGrid;

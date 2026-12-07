@@ -50,3 +50,4 @@ export async function POST(request: Request) {
    refreshHome();
    return NextResponse.json(product, { status: 201 });
 }
+

@@ -15,7 +15,7 @@ export const homeContent = {
    },
    brands: { title: ['Check Out Our', "Shop's Brands"], items: ['Rolex', 'Omega Sense', 'Strata Pro', 'Lumina Core'] },
    detail: {
-      title: ['Here is our Single', 'Product Details'],
+      title: ['A closer look at', 'the details'],
       brand: 'Omega Sense',
       rating: 'Total Ratings (5.00)',
       price: '$189.00',
@@ -42,3 +42,4 @@ export const homeContent = {
       { title: 'Links', links: ['Contact Us', 'Payment Options', 'Shopping Services'] },
    ],
 } as const;
+

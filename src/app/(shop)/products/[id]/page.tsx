@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { ProductPage } from '@/components/pages/products/ProductPage';
+import ProductPage from '@/components/pages/products/ProductPage';
 import { readStore } from '@/lib/data/store';
 import { cacheLife } from 'next/cache';
 

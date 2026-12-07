@@ -1,5 +1,5 @@
 import type { SVGProps } from 'react';
-import { SvgIcon } from '@/components/ui/SvgIcon';
+import SvgIcon from '@/components/ui/SvgIcon';
 type IconProps = SVGProps<SVGSVGElement> & { size?: number; fill?: string; sw?: number };
 const SearchIcon = (props: IconProps) => {
    return (
@@ -10,4 +10,4 @@ const SearchIcon = (props: IconProps) => {
    );
 };
 
-export { SearchIcon };
+export default SearchIcon;

@@ -1,12 +1,12 @@
-import { Header } from '@/components/layout/Header';
-import { Footer } from '@/components/layout/Footer';
-import { BrandsSection } from '@/components/sections/BrandsSection';
-import { HomeHero } from '@/components/sections/HomeHero';
-import { HomeStorySection } from '@/components/sections/HomeStorySection';
-import { LatestProductsSection } from '@/components/sections/LatestProductsSection';
-import { NewsletterSection } from '@/components/sections/NewsletterSection';
-import { ProductDetailsSection } from '@/components/sections/ProductDetailsSection';
-import { HomeSchema } from '@/components/schema/HomeSchema';
+import Header from '@/components/layout/Header';
+import Footer from '@/components/layout/Footer';
+import BrandsSection from '@/components/sections/BrandsSection';
+import HomeHero from '@/components/sections/HomeHero';
+import HomeStorySection from '@/components/sections/HomeStorySection';
+import LatestProductsSection from '@/components/sections/LatestProductsSection';
+import NewsletterSection from '@/components/sections/NewsletterSection';
+import ProductDetailsSection from '@/components/sections/ProductDetailsSection';
+import HomeSchema from '@/components/schema/HomeSchema';
 import type { Product } from '@/types/product';
 import type { HomeData } from '@/types/store';
 
@@ -34,4 +34,4 @@ const HomePage = ({ data }: Props) => {
    );
 };
 
-export { HomePage };
+export default HomePage;

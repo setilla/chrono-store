@@ -11,3 +11,4 @@ export async function POST(request: Request) {
    await writeStore(store);
    return NextResponse.json({ message: 'Thanks for subscribing' }, { status: 201 });
 }
+

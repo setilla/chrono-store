@@ -1,4 +1,4 @@
-﻿import type { ReactNode, SVGProps } from 'react';
+import type { ReactNode, SVGProps } from 'react';
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number; fill?: string; sw?: number };
 type SvgIconProps = IconProps & { children?: ReactNode };
@@ -23,4 +23,4 @@ const SvgIcon = ({ children, size = 12, fill = 'none', sw = 1.5, className = '',
    );
 };
 
-export { SvgIcon };
+export default SvgIcon;

@@ -1,5 +1,5 @@
-import { ActionPill } from '@/components/ui/ActionPill';
-import { ProductImage } from '@/components/ui/ProductImage';
+import ActionPill from '@/components/ui/ActionPill';
+import ProductImage from '@/components/ui/ProductImage';
 import { watchImages } from '@/constants/watch-images';
 
 interface Props {
@@ -33,4 +33,4 @@ const HomeStorySection = ({ content }: Props) => {
    );
 };
 
-export { HomeStorySection };
+export default HomeStorySection;

@@ -11,3 +11,4 @@ export type HomeData = {
 };
 
 export type StoreData = { products: import('@/types/product').Product[]; home: HomeData; subscribers: string[] };
+

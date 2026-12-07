@@ -1,4 +1,4 @@
-﻿import type { HomeSchemaInput } from '@/lib/schema/types/home';
+import type { HomeSchemaInput } from '@/lib/schema/types/home';
 
 export function createHomeSchema({ siteUrl, siteName, description, products }: HomeSchemaInput) {
    return {
@@ -39,3 +39,4 @@ export function createHomeSchema({ siteUrl, siteName, description, products }: H
       ],
    };
 }
+

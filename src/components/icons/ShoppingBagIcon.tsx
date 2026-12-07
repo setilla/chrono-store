@@ -1,5 +1,5 @@
 import type { SVGProps } from 'react';
-import { SvgIcon } from '@/components/ui/SvgIcon';
+import SvgIcon from '@/components/ui/SvgIcon';
 type IconProps = SVGProps<SVGSVGElement> & { size?: number; fill?: string; sw?: number };
 const ShoppingBagIcon = (props: IconProps) => {
    return (
@@ -11,4 +11,4 @@ const ShoppingBagIcon = (props: IconProps) => {
    );
 };
 
-export { ShoppingBagIcon };
+export default ShoppingBagIcon;

@@ -1,6 +1,8 @@
 import 'server-only';
+
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
+
 import { homeContent } from '@/constants/home';
 import type { Product } from '@/types/product';
 import type { StoreData } from '@/types/store';
@@ -34,6 +36,7 @@ const names = [
    'Classic Moonwatch',
    'Executive Day-Date',
 ];
+
 const seedProducts: Product[] = names.map((name, index) => ({
    id: `watch-${String(index + 1).padStart(2, '0')}`,
    name,
@@ -45,6 +48,7 @@ const seedProducts: Product[] = names.map((name, index) => ({
    currency: 'USD',
    featured: index === 0,
 }));
+
 const seedData: StoreData = {
    products: seedProducts,
    home: {
@@ -61,7 +65,12 @@ const seedData: StoreData = {
 
 export async function readStore(): Promise<StoreData> {
    try {
-      return JSON.parse(await readFile(dataPath, 'utf8')) as StoreData;
+      const store = JSON.parse(await readFile(dataPath, 'utf8')) as StoreData;
+      const storedTitle = store.home.detail.title as readonly string[];
+      if (storedTitle[0] === 'Here is our Single') {
+         store.home = { ...store.home, detail: { ...store.home.detail, title: homeContent.detail.title } };
+      }
+      return store;
    } catch (error) {
       if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
       await mkdir(path.dirname(dataPath), { recursive: true });
@@ -69,6 +78,7 @@ export async function readStore(): Promise<StoreData> {
       return structuredClone(seedData);
    }
 }
+
 export async function writeStore(data: StoreData) {
    await mkdir(path.dirname(dataPath), { recursive: true });
    await writeFile(dataPath, `${JSON.stringify(data, null, 2)}\n`, 'utf8');

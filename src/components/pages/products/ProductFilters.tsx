@@ -105,4 +105,4 @@ const ProductFilters = ({ brands }: Props) => {
    );
 };
 
-export { ProductFilters };
+export default ProductFilters;

@@ -1,8 +1,8 @@
 import Link from 'next/link';
 
-import { FacebookIcon } from '@/components/icons/FacebookIcon';
-import { InstagramIcon } from '@/components/icons/InstagramIcon';
-import { XIcon } from '@/components/icons/XIcon';
+import FacebookIcon from '@/components/icons/FacebookIcon';
+import InstagramIcon from '@/components/icons/InstagramIcon';
+import XIcon from '@/components/icons/XIcon';
 
 interface Props {
    columns: readonly { title: string; links: readonly string[] }[];
@@ -29,8 +29,12 @@ const Footer = ({ columns }: Props) => {
                                     link === 'Watch' || link === 'Purchase'
                                        ? '/products'
                                        : link === 'About Us'
-                                         ? '/#story-title'
-                                         : '/#footer'
+                                         ? '/about-us'
+                                         : link === 'Contact Us'
+                                           ? '/contact-us'
+                                           : link === 'FAQs'
+                                             ? '/faq'
+                                             : '/#footer'
                                  }
                                  className='cursor-pointer transition-colors hover:text-amber-600 dark:hover:text-amber-300'
                               >
@@ -64,4 +68,4 @@ const Footer = ({ columns }: Props) => {
    );
 };
 
-export { Footer };
+export default Footer;

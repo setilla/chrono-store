@@ -1,4 +1,4 @@
-import { JsonLD } from '@/components/schema/JsonLD';
+import JsonLD from '@/components/schema/JsonLD';
 import { siteConfig } from '@/config/site';
 import { createProductDetailSchema } from '@/lib/schema/products';
 import type { Product } from '@/types/product';
@@ -22,4 +22,4 @@ const ProductDetailSchema = ({ product }: Props) => (
    />
 );
 
-export { ProductDetailSchema };
+export default ProductDetailSchema;

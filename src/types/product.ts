@@ -17,3 +17,4 @@ export type ProductPageResult = {
    total: number;
    hasMore: boolean;
 };
+

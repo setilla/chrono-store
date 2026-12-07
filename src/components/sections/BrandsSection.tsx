@@ -5,8 +5,8 @@ import Link from 'next/link';
 import { useState } from 'react';
 import type { Product } from '@/types/product';
 
-import { ChevronDownIcon } from '@/components/icons/ChevronDownIcon';
-import { ProductImage } from '@/components/ui/ProductImage';
+import ChevronDownIcon from '@/components/icons/ChevronDownIcon';
+import ProductImage from '@/components/ui/ProductImage';
 
 interface Props {
    content: { title: readonly string[]; items: readonly string[] };
@@ -72,4 +72,4 @@ const BrandsSection = ({ content, products }: Props) => {
    );
 };
 
-export { BrandsSection };
+export default BrandsSection;

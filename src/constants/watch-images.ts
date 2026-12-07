@@ -8,3 +8,4 @@ export const watchImages = [
    'https://www.irantimer.com/Images/Products/Middle/1322b3b578e049538d4abbe109142d54.jpg',
    'https://www.irantimer.com/Images/Products/Middle/4124cf2f711b48e595855bbc01326153.jpg',
 ] as const;
+

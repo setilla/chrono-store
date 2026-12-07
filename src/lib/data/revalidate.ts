@@ -9,3 +9,4 @@ export function isRevalidateAuthorized(request: Request) {
    const secret = process.env.REVALIDATE_SECRET;
    return Boolean(secret && request.headers.get('authorization') === `Bearer ${secret}`);
 }
+

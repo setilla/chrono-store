@@ -1,6 +1,6 @@
-import { Stars } from '@/components/icons/Stars';
-import { ActionPill } from '@/components/ui/ActionPill';
-import { ProductImage } from '@/components/ui/ProductImage';
+import Stars from '@/components/icons/Stars';
+import ActionPill from '@/components/ui/ActionPill';
+import ProductImage from '@/components/ui/ProductImage';
 import { watchImages } from '@/constants/watch-images';
 
 interface Props {
@@ -54,4 +54,4 @@ const HomeHero = ({ content }: Props) => {
    );
 };
 
-export { HomeHero };
+export default HomeHero;

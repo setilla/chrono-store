@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { ChevronRightIcon } from '@/components/icons/ChevronRightIcon';
+import ChevronRightIcon from '@/components/icons/ChevronRightIcon';
 
 type ActionPillProps = { children: ReactNode; dark?: boolean; type?: 'button' | 'submit'; onClick?: () => void };
 
@@ -16,4 +16,4 @@ const ActionPill = ({ children, dark = false, type = 'button', onClick }: Action
    );
 };
 
-export { ActionPill };
+export default ActionPill;

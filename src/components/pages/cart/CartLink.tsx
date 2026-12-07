@@ -1,11 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { ShoppingBagIcon } from '@/components/icons/ShoppingBagIcon';
+import ShoppingBagIcon from '@/components/icons/ShoppingBagIcon';
 import { useAppSelector } from '@/lib/cart/hooks';
 
 const CartLink = () => {
-   const count = useAppSelector((state) => state.cart.items.reduce((sum, item) => sum + item.quantity, 0));
+   const count = useAppSelector((state) => state.cart.items.length);
    return (
       <Link
          href='/cart'
@@ -22,4 +22,4 @@ const CartLink = () => {
    );
 };
 
-export { CartLink };
+export default CartLink;

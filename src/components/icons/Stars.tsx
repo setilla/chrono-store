@@ -1,4 +1,4 @@
-import { SvgIcon } from '@/components/ui/SvgIcon';
+import SvgIcon from '@/components/ui/SvgIcon';
 interface Props {
    size?: number;
 }
@@ -15,4 +15,4 @@ const Stars = ({ size = 14 }: Props) => {
    );
 };
 
-export { Stars };
+export default Stars;

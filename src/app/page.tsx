@@ -1,6 +1,8 @@
-import { HomePage } from '@/components/pages/home/HomePage';
-import { readStore } from '@/lib/data/store';
 import { cacheLife, cacheTag } from 'next/cache';
+
+import HomePage from '@/components/pages/home/HomePage';
+
+import { readStore } from '@/lib/data/store';
 
 async function getHomeData() {
    'use cache';

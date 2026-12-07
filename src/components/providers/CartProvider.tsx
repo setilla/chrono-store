@@ -1,3 +1,3 @@
 'use client';
 
-export { ClientCartProvider as CartProvider } from './ClientCartProvider';
+export { default } from './ClientCartProvider';

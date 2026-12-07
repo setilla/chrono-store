@@ -1,9 +1,9 @@
 import { Suspense } from 'react';
-import { Footer } from '@/components/layout/Footer';
-import { Header } from '@/components/layout/Header';
-import { InfiniteProductGrid } from '@/components/pages/products/InfiniteProductGrid';
-import { ProductFilters } from '@/components/pages/products/ProductFilters';
-import { ProductListSchema } from '@/components/schema/ProductListSchema';
+import Footer from '@/components/layout/Footer';
+import Header from '@/components/layout/Header';
+import InfiniteProductGrid from '@/components/pages/products/InfiniteProductGrid';
+import ProductFilters from '@/components/pages/products/ProductFilters';
+import ProductListSchema from '@/components/schema/ProductListSchema';
 import type { ProductPageResult } from '@/types/product';
 import type { StoreData } from '@/types/store';
 
@@ -42,7 +42,7 @@ const ProductsPage = ({ store, searchParams }: Props) => {
       <main className='mx-auto min-h-screen max-w-[1440px] bg-[#fafafa] px-4 text-black transition-colors dark:bg-neutral-900 dark:text-neutral-100 md:px-[5%]'>
          <ProductListSchema products={filtered} />
          <Header />
-         <section className='py-12 md:py-16' aria-labelledby='products-title'>
+         <section id='collection' className='py-12 md:py-16' aria-labelledby='products-title'>
             <p className='text-center text-xs uppercase tracking-[0.25em] text-black/55 dark:text-white/55'>
                The Chrono collection
             </p>
@@ -64,4 +64,4 @@ const ProductsPage = ({ store, searchParams }: Props) => {
    );
 };
 
-export { ProductsPage };
+export default ProductsPage;

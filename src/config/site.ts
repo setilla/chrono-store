@@ -8,3 +8,4 @@ export const siteConfig = {
    locale: 'en_US',
    ogImage: '/og-image.jpg',
 } as const;
+

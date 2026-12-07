@@ -1,7 +1,7 @@
-import { Footer } from '@/components/layout/Footer';
-import { Header } from '@/components/layout/Header';
-import { ProductDetailsSection } from '@/components/sections/ProductDetailsSection';
-import { ProductDetailSchema } from '@/components/schema/ProductDetailSchema';
+import Footer from '@/components/layout/Footer';
+import Header from '@/components/layout/Header';
+import ProductDetailsSection from '@/components/sections/ProductDetailsSection';
+import ProductDetailSchema from '@/components/schema/ProductDetailSchema';
 import type { Product } from '@/types/product';
 import type { HomeData } from '@/types/store';
 
@@ -19,4 +19,4 @@ const ProductPage = ({ product, home }: Props) => (
    </main>
 );
 
-export { ProductPage };
+export default ProductPage;

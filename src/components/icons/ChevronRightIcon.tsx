@@ -1,5 +1,5 @@
 import type { SVGProps } from 'react';
-import { SvgIcon } from '@/components/ui/SvgIcon';
+import SvgIcon from '@/components/ui/SvgIcon';
 type IconProps = SVGProps<SVGSVGElement> & { size?: number; fill?: string; sw?: number };
 const ChevronRightIcon = (props: IconProps) => {
    return (
@@ -9,4 +9,4 @@ const ChevronRightIcon = (props: IconProps) => {
    );
 };
 
-export { ChevronRightIcon };
+export default ChevronRightIcon;

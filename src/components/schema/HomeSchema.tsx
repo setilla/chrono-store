@@ -1,6 +1,6 @@
 import { siteConfig } from '@/config/site';
 import { createHomeSchema } from '@/lib/schema/home';
-import { JsonLD } from '@/components/schema/JsonLD';
+import JsonLD from '@/components/schema/JsonLD';
 import type { Product } from '@/types/product';
 
 interface Props {
@@ -25,4 +25,4 @@ const HomeSchema = ({ products, description }: Props) => {
    return <JsonLD data={schema} />;
 };
 
-export { HomeSchema };
+export default HomeSchema;

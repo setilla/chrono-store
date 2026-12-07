@@ -27,3 +27,4 @@ export const createProductDetailSchema = ({ siteUrl, name, description, image, u
    offers: { '@type': 'Offer', url, price, priceCurrency: currency, availability: availability ?? 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition' },
    isPartOf: { '@id': siteUrl + '/#website' },
 });
+

@@ -2,8 +2,8 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { Header } from '@/components/layout/Header';
-import { ProductImage } from '@/components/ui/ProductImage';
+import Header from '@/components/layout/Header';
+import ProductImage from '@/components/ui/ProductImage';
 import { useAppDispatch, useAppSelector } from '@/lib/cart/hooks';
 import { clearCart, removeFromCart, setQuantity } from '@/lib/cart/cartSlice';
 
@@ -145,4 +145,4 @@ const CartContents = () => {
    );
 };
 
-export { CartPage };
+export default CartPage;

@@ -1,4 +1,4 @@
-﻿import type { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 type SectionHeadingProps = { children: ReactNode; light?: boolean };
 
@@ -12,4 +12,4 @@ const SectionHeading = ({ children, light = false }: SectionHeadingProps) => {
    );
 };
 
-export { SectionHeading };
+export default SectionHeading;

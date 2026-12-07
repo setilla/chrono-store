@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { AddToCartButton } from '@/components/pages/cart/AddToCartButton';
-import { ActionPill } from '@/components/ui/ActionPill';
-import { ProductImage } from '@/components/ui/ProductImage';
-import { SectionHeading } from '@/components/ui/SectionHeading';
+import AddToCartButton from '@/components/pages/cart/AddToCartButton';
+import ActionPill from '@/components/ui/ActionPill';
+import ProductImage from '@/components/ui/ProductImage';
+import SectionHeading from '@/components/ui/SectionHeading';
 import type { Product } from '@/types/product';
 
 interface Props {
@@ -53,4 +53,4 @@ const LatestProductsSection = ({ products, content }: Props) => {
    );
 };
 
-export { LatestProductsSection };
+export default LatestProductsSection;
