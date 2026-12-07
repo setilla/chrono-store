@@ -1,7 +1,10 @@
-import InfoPage from '@/components/pages/InfoPage';
-import { readStore } from '@/lib/data/store';
+import { Suspense } from 'react';
+import InfoPageData from '@/components/pages/InfoPageData';
 
-export default async function FAQPage() {
-   const store = await readStore();
-   return <InfoPage kind='faq' home={store.home} />;
+export default function FAQPage() {
+   return (
+      <Suspense fallback={null}>
+         <InfoPageData kind='faq' />
+      </Suspense>
+   );
 }
